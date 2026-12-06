@@ -64,7 +64,9 @@ recognizer:
     url: "^(www[.]|https?:|ftp[.:]|mailto:|file:).*$|^[a-z]+[.].+$"
 
 ascii_composer:
-  good_old_caps_lock: true
+  good_old_caps_lock: true  # Caps Lock 鍵點亮西文大寫（若爲 false 則 Caps Lock 點亮西文小寫）
+  inline_uppercase: false   # 遇大寫字母自動進入臨時西文（可根據字母表決定是否在輸入方案中開啓）
+  inline_keypad: false      # 輸入中敲小鍵盤強制轉爲西文數字（若爲 false 則放行給 selector 選字）
   switch_key:
     Shift_L: inline_ascii
     Shift_R: commit_text
